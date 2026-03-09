@@ -1,0 +1,14 @@
+{
+    "@@locale": "rw",
+    "appTitle": "Gusuzuma Indwara y'Ibibabi",
+    "captureImage": "Fata Ifoto",
+    "uploadImage": "Shyiraho Ifoto",
+    "offlineSyncing": "Guhuza amakuru atari kuri interineti...",
+    "scanResult": "Ibyavuye mu Isuzuma",
+    "healthy": "Kizima",
+    "infected": "Cyanze",
+    "recommendations": "Inama",
+    "settings": "Igenamiterere",
+    "language": "Ururimi",
+    "theme": "Insanganyamatsiko"
+}

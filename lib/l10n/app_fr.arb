@@ -1,0 +1,14 @@
+{
+    "@@locale": "fr",
+    "appTitle": "Détection des Taches Angulaires",
+    "captureImage": "Prendre une photo",
+    "uploadImage": "Importer une image",
+    "offlineSyncing": "Synchronisation des données hors ligne...",
+    "scanResult": "Résultat de l'analyse",
+    "healthy": "Sain",
+    "infected": "Infecté",
+    "recommendations": "Recommandations",
+    "settings": "Paramètres",
+    "language": "Langue",
+    "theme": "Thème"
+}

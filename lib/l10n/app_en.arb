@@ -1,0 +1,17 @@
+{
+    "@@locale": "en",
+    "appTitle": "Angular Leaf Spot Detection",
+    "@appTitle": {
+        "description": "The title of the application"
+    },
+    "captureImage": "Capture Image",
+    "uploadImage": "Upload Image",
+    "offlineSyncing": "Syncing offline data...",
+    "scanResult": "Scan Result",
+    "healthy": "Healthy",
+    "infected": "Infected",
+    "recommendations": "Recommendations",
+    "settings": "Settings",
+    "language": "Language",
+    "theme": "Theme"
+}
