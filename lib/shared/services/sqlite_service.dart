@@ -8,7 +8,7 @@ class SQLiteService {
 
   Future<Database> get database async {
     if (_database != null) return _database!;
-    _database = await _initDB('angular_leaf_spot.db');
+    _database = await _initDB('als.db');
     return _database!;
   }
 

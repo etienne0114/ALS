@@ -1,16 +1,21 @@
+import 'package:angular_leaf_app/features/auth/presentation/pages/login_page.dart';
+import 'package:angular_leaf_app/features/auth/presentation/pages/register_page.dart';
+import 'package:angular_leaf_app/features/auth/presentation/pages/welcome_page.dart';
+import 'package:angular_leaf_app/features/dashboard/presentation/pages/dashboard_page.dart';
+import 'package:angular_leaf_app/features/image_classification/domain/entities/prediction_result.dart';
+import 'package:angular_leaf_app/features/image_classification/presentation/pages/classification_page.dart';
+import 'package:angular_leaf_app/features/image_classification/presentation/pages/classification_result_page.dart';
 import 'package:go_router/go_router.dart';
-
-import '../../features/auth/presentation/pages/login_page.dart';
-import '../../features/auth/presentation/pages/register_page.dart';
-import '../../features/dashboard/presentation/pages/dashboard_page.dart';
-import '../../features/image_classification/domain/entities/prediction_result.dart';
-import '../../features/image_classification/presentation/pages/classification_page.dart';
-import '../../features/image_classification/presentation/pages/classification_result_page.dart';
 
 class AppRouter {
   static final GoRouter router = GoRouter(
-    initialLocation: '/login', // Start at login
+    initialLocation: '/welcome',
     routes: [
+      GoRoute(
+        path: '/welcome',
+        name: 'welcome',
+        builder: (context, state) => const WelcomePage(),
+      ),
       GoRoute(
         path: '/',
         name: 'dashboard',
